@@ -1,12 +1,12 @@
 #!/bin/sh
 ##############################################
-#  SoundStream v4.8 - Installer for Enigma2
+# YassinSetup - Installer for Enigma2
 #  Usage:
 #  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/skin-yassin-fhd/refs/heads/main/skin-yassin-fhd.sh -O - | /bin/sh
 ##############################################
 
 PLUGIN_NAME="YassinSetup
-PLUGIN_VER="4.8"
+PLUGIN_VER="00"
 URL="https://github.com/tarek1902/skin-yassin-fhd/raw/refs/heads/main/yassin.tar.xz"
 ARCHIVE="/tmp/yassin.tar.xz"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup"
