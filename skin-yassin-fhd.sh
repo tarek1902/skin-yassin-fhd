@@ -2,7 +2,7 @@
 ##############################################
 #  SoundStream v4.8 - Installer for Enigma2
 #  Usage:
-#  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/skin-yassin-fhd/refs/heads/main/soundstream48.sh -O - | /bin/sh
+#  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/skin-yassin-fhd/refs/heads/main/skin-yassin-fhd.sh -O - | /bin/sh
 ##############################################
 
 PLUGIN_NAME="YassinSetup
