@@ -2,12 +2,12 @@
 ##############################################
 #  SoundStream v4.8 - Installer for Enigma2
 #  Usage:
-#  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/soundstream-audio/refs/heads/main/soundstream48.sh -O - | /bin/sh
+#  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/skin-yassin-fhd/refs/heads/main/soundstream48.sh -O - | /bin/sh
 ##############################################
 
 PLUGIN_NAME="SoundStream"
 PLUGIN_VER="4.8"
-URL="https://github.com/tarek1902/soundstream-audio/raw/refs/heads/main/SoundStreamv48.tar.gz"
+URL="https://github.com/tarek1902/skin-yassin-fhd/raw/refs/heads/main/SoundStreamv48.tar.gz"
 ARCHIVE="/tmp/SoundStreamv48.tar.gz"
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/SoundStream"
 
