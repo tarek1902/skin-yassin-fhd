@@ -5,11 +5,11 @@
 #  wget -q "--no-check-certificate" https://raw.githubusercontent.com/tarek1902/skin-yassin-fhd/refs/heads/main/soundstream48.sh -O - | /bin/sh
 ##############################################
 
-PLUGIN_NAME="SoundStream"
+PLUGIN_NAME="YassinSetup
 PLUGIN_VER="4.8"
-URL="https://github.com/tarek1902/skin-yassin-fhd/raw/refs/heads/main/SoundStreamv48.tar.gz"
-ARCHIVE="/tmp/SoundStreamv48.tar.gz"
-PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/SoundStream"
+URL="https://github.com/tarek1902/skin-yassin-fhd/raw/refs/heads/main/yassin.tar.xz"
+ARCHIVE="/tmp/yassin.tar.xz"
+PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/YassinSetup"
 
 # ---------- Colors ----------
 G="\033[1;32m"; R="\033[1;31m"; Y="\033[1;33m"; C="\033[1;36m"; N="\033[0m"
